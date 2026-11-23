@@ -9,7 +9,7 @@ title: "VA Compensation Calculator"
 description: "Free VA disability & compensation calculator for iPhone, iPad and Apple Watch — combined ratings (38 CFR), monthly pay, backpay, SMC, a Claim Finder, survivor benefits (DIC), and the full 38 CFR diagnostic-code schedule. Built by a veteran, no ads, no account."
 header:
   og_image: /assets/images/va-disability-app-images/og-card.png
-last_modified_at: 2026-11-11T00:00:00-05:00
+last_modified_at: 2026-12-01T00:00:00-05:00
 
 toc: true
 toc_label: "On this page"
@@ -505,14 +505,14 @@ New here? [Watch the 8-minute Getting Started video](/va-compensation-calculator
   - Conditions VA presumes are service-connected after certain service — Agent Orange, burn pits and the PACT Act's other exposures, Gulf War illnesses, Camp Lejeune, radiation, former prisoners of war and more
   - Conditions linked to what you did in service — loud noise, combat, blasts, asbestos, diving and more — with what VA accepts as proof of the duty; these aren't presumptions
   - Each condition cites its 38 CFR section or VA page; Add puts it on your list as a claim you might file, and the main screen shows what it could mean for your rating and pay
-  - The lists update without an app update when a law or VA's lists change, and each update is signed
+  - The lists update without an app update when a law or VA's lists change, and each update is signed; conditions an update adds for your service are marked New
 
 ### Military Job Lookup
   - The job code from block 11 of your DD 214 — an MOS, rating or AFSC — or its title, in every branch, the Space Force included
   - More than 5,000 job codes, today's and older ones, many retired decades ago; type the code the way your records print it, skill level and all (11B1P, BM2, 2A571), or browse by branch and career field
   - A job's page — its official description, what it became or what came before it, the duties often part of it, and, for jobs on VA's own asbestos list, the exposure level VA's manual gives the job
   - "This was my job" keeps it in My Profile, and its duties go into what you did in the Claim Finder
-  - The lists update without an app update
+  - The lists update without an app update, and if a job you looked for and couldn't find is added, the app tells you; what you searched for stays on your device
 
 ### My Profile
   - Your dependents, SMC and TDIU, and your military service — your jobs, where you served and what you did — in one place
@@ -603,12 +603,21 @@ New here? [Watch the 8-minute Getting Started video](/va-compensation-calculator
   - Per-screen help and quick settings access
   - Search and filter on the Disabilities list
   - Smart year picker that auto-shows during COLA transition windows
-  - News in the app — COLA updates, VA changes and app news
+  - News in the app — COLA updates, VA changes and app news; it checks for new posts when you open it, and you can pull down to check again
+  - Data Updates in Settings — when the pay tables, the Claim Finder's lists, the job lists and News last changed, and Check Now to look for updates yourself
   - A welcome for new users that asks where you are with VA, and an 8-minute [Getting Started video](/va-compensation-calculator/getting-started/)
 
 ## Version History
 
-<strong>v1.27.1 — November 2026</strong> <em>(Latest)</em>
+<strong>v1.27.2 — December 2026</strong> <em>(Latest)</em>
+  - **Data Updates** — in Settings: when the pay tables, the Claim Finder's lists, the job lists and News last changed, and Check Now to look for updates yourself
+  - **Military Job Lookup** — tells you when a job you looked for and couldn't find is added to its lists
+  - **Claim Finder** — when VA adds conditions to a list for your service, they're marked New
+  - **News** — checks for new posts when you open it; pull down to check again
+  - **Bilateral factor** — a condition added from the Claim Finder or a diagnostic code page can now be marked bilateral, and any saved condition can be changed; before, those never got the factor
+  - **Also:** add a disability with just its rating and name it later, Claim Tracker dates stay on the day you entered when you travel or move across time zones, and fixes across Backpay, Rating & Pay, Survivor Benefits, the Claim Finder, the 38 CFR codes, the Symptom Log and the Apple Watch app
+
+<strong>v1.27.1 — November 2026</strong>
   - **Survivor Benefits (DIC)** — what VA would pay your spouse and children as your survivors, line by line, and when each rule would apply: a service-connected death at any time, almost any cause after 10 years rated 100% or TDIU without a break, and the 8-year provision; a survivor can estimate their own too
   - **Apple Watch** — your rating, monthly pay and next pay date on your wrist and your watch face, and your Claim Tracker dates; log a Symptom Log episode the moment it starts, or say "Log a migraine" to Siri; a lock instead of your numbers with App Lock on
   - **Getting Started video** — an 8-minute tour of the app, on the welcome screen and in Help
