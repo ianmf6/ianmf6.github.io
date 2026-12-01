@@ -13,7 +13,7 @@ toc_label: "On this page"
 ---
 
 **Effective date:** November 7, 2025  
-**Last updated:** November 1, 2026  
+**Last updated:** December 1, 2026  
 
 ---
 
@@ -34,6 +34,8 @@ All disability ratings, dependent information, and settings you enter into VA Co
 That includes **My Profile** (starting with version 1.27.0): your dependents, your Special Monthly Compensation and TDIU, and your military service, meaning the jobs you look up in Military Job Lookup, where you served and what you did. It also includes the answers you give the welcome screen's questions and anything you mark in the Claim Finder or in "What you may be able to claim". The Claim Finder and Military Job Lookup work entirely on your device, from lists that ship with the app or arrive through the update check below. VA never sees any of it, and I don't either.
 
 Starting with version 1.27.1, your saved data also includes what you enter in **Survivor Benefits** under "For your family": the month your 100% or TDIU rating began, the month you married, whether you've been rated that way since you left active duty, whether you're a former prisoner of war, and how many of your children are 18 or older and became disabled before 18. These are stored in `userData.json` with the rest of your data and never sent. The answers you give under "For a survivor" aren't saved at all: they're kept only while that screen is open.
+
+Starting with version 1.27.2, when Military Job Lookup finds nothing for a job code you type, the app keeps that code on your device (at most 10 codes, each for up to a year), so it can tell you if a later update of the job lists adds it. These codes are kept in the app's settings, not in `userData.json`: they're never sent, never part of analytics (which can count that such a notice was shown, never which code), and not included in backups. Delete Disabilities & Dependents and Reset App to Defaults clear them.
 
 Because data is stored in the app's Documents directory, it may be accessible via iTunes or Finder file sharing when your device is connected to a computer, and may be visible through the iOS Files app depending on your device settings. You can review your stored data at any time within the app via Settings → Data Management → View Saved Data.
 
@@ -83,7 +85,7 @@ Because this data contains no identifying information and is never combined with
 
 ### Update check (pay tables, news, lists and app version)
 
-Starting with version 1.26.13, when you open the app, and when you return to it (at most once an hour), the app downloads a small file from a server I operate (apps.ianm.tech). The file says what's newest: the current version of the app on the App Store, the latest compensation pay tables, the latest news posts, and, starting with version 1.27.0, the latest Claim Finder lists (the conditions VA presumes after certain service, and those often claimed together), military job lists (what Military Job Lookup searches), and the Support & Community resources (the phone numbers and links on that screen). When something is newer than what the app already has, the app downloads it too. This is how new VA rates, for example after the yearly cost-of-living adjustment, a change to VA's lists, a changed phone number, and news reach the app without an app update.
+Starting with version 1.26.13, when you open the app, and when you return to it (at most once an hour), and, starting with version 1.27.2, when you open News or tap Check Now in Settings → Data Updates (at most once a minute), the app downloads a small file from a server I operate (apps.ianm.tech). The file says what's newest: the current version of the app on the App Store, the latest compensation pay tables, the latest news posts, and, starting with version 1.27.0, the latest Claim Finder lists (the conditions VA presumes after certain service, and those often claimed together), military job lists (what Military Job Lookup searches), and the Support & Community resources (the phone numbers and links on that screen). When something is newer than what the app already has, the app downloads it too. This is how new VA rates, for example after the yearly cost-of-living adjustment, a change to VA's lists, a changed phone number, and news reach the app without an app update.
 
 These requests **send nothing about you**: no identifier, no analytics, nothing you entered, and no cookies. They are plain downloads of the same public files every user gets. As with any connection to a website, your IP address is visible to the server and to Cloudflare, which carries the traffic to it. The server's logs don't keep IP addresses. The update check runs whether or not analytics are on, because it isn't analytics: it's how the app gets current rates.
 
